@@ -1,0 +1,6 @@
+{
+  "name": "Student Mental Health & Stress Relief Hub",
+  "description": "A serene, multi-page static wellness platform designed to help students understand emotions, manage academic pressure, practice guided breathing, and explore everyday stress-relief tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

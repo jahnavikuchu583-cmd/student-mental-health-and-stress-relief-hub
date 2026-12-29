@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Wellness Toolkit — Student Mental Health &amp; Stress Relief Hub</title>
+    <meta
+      name="description"
+      content="Explore practical stress management tips, 5-4-3-2-1 mindfulness grounding, study-life balance habits, positive affirmations, and a private daily mood check-in."
+    />
+    <meta property="og:title" content="Student Wellness Toolkit — Student Mental Health &amp; Stress Relief Hub" />
+    <meta
+      property="og:description"
+      content="Explore practical stress management tips, 5-4-3-2-1 mindfulness grounding, study-life balance habits, positive affirmations, and a private daily mood check-in."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Shared Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-link">Student Wellness Hub</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="breathe.html" class="nav-link">Breathe</a>
+          <a href="toolkit.html" class="nav-link" aria-current="page">Toolkit</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="breathe.html" class="btn btn-primary btn-sm header-cta">Start Breathing</a>
+          <button
+            type="button"
+            id="menu-toggle"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Open navigation menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="breathe.html" class="mobile-nav-link">Breathe</a></li>
+          <li><a href="toolkit.html" class="mobile-nav-link" aria-current="page">Toolkit</a></li>
+          <li><a href="about.html" class="mobile-nav-link">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="page-content">
+      <section class="page-hero" aria-labelledby="toolkit-heading">
+        <div class="container">
+          <div class="page-hero-inner">
+            <span class="eyebrow">Student Wellness Toolkit</span>
+            <h1 id="toolkit-heading">Simple, practical tools for steadier days</h1>
+            <p>
+              Pick one small idea that fits how you feel right now — whether you need to break down homework, calm a racing mind, read an encouraging note, or check in with your mood.
+            </p>
+          </div>
+
+          <nav class="jump-links" aria-label="Toolkit sections">
+            <a href="#stress-management" class="jump-link">Stress Management</a>
+            <a href="#mindfulness" class="jump-link">Mindfulness Activities</a>
+            <a href="#balance" class="jump-link">Study-Life Balance</a>
+            <a href="#affirmations" class="jump-link">Positive Affirmations</a>
+            <a href="#mood-checkin" class="jump-link">Daily Mood Check-in</a>
+          </nav>
+        </div>
+      </section>
+
+      <!-- A. Stress Management -->
+      <section id="stress-management" class="section-tight" style="padding-top:1.5rem;" aria-labelledby="stress-heading">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Section A</span>
+            <h2 id="stress-heading">Stress Management</h2>
+            <p class="section-lead">
+              Manageable routines help turn overwhelming weeks into calm, repeatable steps.
+            </p>
+          </div>
+
+          <div class="toolkit-grid-4">
+            <article class="card">
+              <h3>Taking short study breaks</h3>
+              <p style="margin-bottom:0;">
+                Step away for 5 minutes after every 25–30 minutes of focused work. Stretch, look out a window, or grab water so your attention stays fresh instead of drained.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Breaking large tasks into smaller steps</h3>
+              <p style="margin-bottom:0;">
+                Instead of writing &ldquo;Study for science test,&rdquo; try &ldquo;Read chapter summary,&rdquo; &ldquo;Draw one diagram,&rdquo; and &ldquo;Practise three questions.&rdquo; Small finishes build real momentum.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Organising study schedules</h3>
+              <p style="margin-bottom:0;">
+                Plan realistic blocks with built-in buffer time for rest, meals, and unexpected homework. A lighter schedule you can actually keep beats a crowded timetable every time.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Identifying stressful situations</h3>
+              <p style="margin-bottom:0;">
+                Notice what tends to trigger tension — crowded study groups, late-night cramming, or unclear instructions. Recognising the pattern lets you pause early or ask a teacher for help.
+              </p>
+            </article>
+          </div>
+
+          <!-- Interactive Mini Task Breaker -->
+          <div class="task-breaker" aria-labelledby="breaker-heading">
+            <h3 id="breaker-heading">Try breaking one big task into three calm steps</h3>
+            <p style="margin-bottom:0;font-size:0.95rem;">
+              Type an assignment or chapter that feels heavy today. Nothing you type is saved or sent anywhere.
+            </p>
+            <form id="task-breaker-form" class="task-breaker-form">
+              <label for="task-input" class="sr-only">Task or assignment name</label>
+              <input
+                type="text"
+                id="task-input"
+                class="text-input"
+                placeholder="For example: History essay outline or Maths revision"
+                maxlength="80"
+              />
+              <button type="submit" class="btn btn-primary btn-sm">Break It Down</button>
+            </form>
+            <ul id="task-steps-output" class="task-steps-output" hidden aria-live="polite"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- B. Mindfulness Activities -->
+      <section id="mindfulness" class="section hairline-top" aria-labelledby="mindfulness-heading">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Section B</span>
+            <h2 id="mindfulness-heading">Mindfulness Activities</h2>
+            <p class="section-lead">
+              Mindfulness simply means bringing gentle attention back to the present moment — without judging yourself for getting distracted.
+            </p>
+          </div>
+
+          <!-- Interactive 5-4-3-2-1 Grounding -->
+          <div class="grounding-card">
+            <h3>Five-Senses Grounding (5–4–3–2–1)</h3>
+            <p style="margin-bottom:0;">
+              When your mind jumps ahead to worries, use your five senses to come quietly back to the room around you. Tap each step as you notice it.
+            </p>
+
+            <div class="grounding-list" role="group" aria-label="Five senses grounding checklist">
+              <button type="button" class="grounding-step" aria-pressed="false">
+                <span class="grounding-num">5</span>
+                <span class="grounding-sense">Things you see</span>
+                <span class="grounding-desc">Notice five calm shapes, colours, or details near you.</span>
+              </button>
+
+              <button type="button" class="grounding-step" aria-pressed="false">
+                <span class="grounding-num">4</span>
+                <span class="grounding-sense">Things you feel</span>
+                <span class="grounding-desc">Notice the chair beneath you, your sleeves, or cool air.</span>
+              </button>
+
+              <button type="button" class="grounding-step" aria-pressed="false">
+                <span class="grounding-num">3</span>
+                <span class="grounding-sense">Things you hear</span>
+                <span class="grounding-desc">Listen softly for distant birds, a fan, or quiet voices.</span>
+              </button>
+
+              <button type="button" class="grounding-step" aria-pressed="false">
+                <span class="grounding-num">2</span>
+                <span class="grounding-sense">Things you smell</span>
+                <span class="grounding-desc">Notice fresh air, notebook paper, soap, or a warm drink.</span>
+              </button>
+
+              <button type="button" class="grounding-step" aria-pressed="false">
+                <span class="grounding-num">1</span>
+                <span class="grounding-sense">Thing you taste</span>
+                <span class="grounding-desc">Notice a sip of water or simply the quiet breath in your mouth.</span>
+              </button>
+            </div>
+
+            <div class="grounding-status-row">
+              <p id="grounding-status" class="grounding-status" aria-live="polite">
+                Click each sense gently as you notice your surroundings.
+              </p>
+              <button type="button" id="grounding-reset" class="btn btn-ghost btn-sm">Reset Steps</button>
+            </div>
+          </div>
+
+          <div class="breath-benefits-grid" style="margin-top:1.75rem;">
+            <article class="card">
+              <h3>Short mindfulness exercises</h3>
+              <p style="margin-bottom:0;">
+                Spend one quiet minute simply counting five slow breaths from one to five. Whenever a thought drifts in, gently return to one without frustration.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Positive reflection</h3>
+              <p style="margin-bottom:0;">
+                At the end of the day, write down one thing you handled calmly, one lesson that clicked, or one small kindness you noticed around you.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Quiet relaxation moments</h3>
+              <p style="margin-bottom:0;">
+                Sit by an open window, listen to gentle instrumental music, or rest your eyes with your palms for thirty seconds after finishing homework.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. Study-Life Balance -->
+      <section id="balance" class="section hairline-top" aria-labelledby="balance-heading">
+        <div class="container">
+          <div class="balance-split">
+            <div>
+              <div class="illustration-frame illustration-frame--wide">
+                <img
+                  src="src/assets/images/toolkit_mindful_desk_1798523139018.jpg"
+                  alt="Watercolor illustration of a tidy wooden study desk by a morning window with an open blank notebook, wooden pencil, ceramic teacup, folded origami crane, and eucalyptus leaves."
+                  referrerpolicy="no-referrer"
+                />
+                <div class="illustration-fallback" aria-hidden="true">
+                  <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="12" y="18" width="40" height="30" rx="4"></rect>
+                    <line x1="32" y1="18" x2="32" y2="48"></line>
+                  </svg>
+                  <p style="margin-top:0.75rem;">Space to learn, space to rest.</p>
+                </div>
+              </div>
+              <p class="illustration-caption" style="text-align:left;">A calm desk leaves room for curiosity and rest.</p>
+            </div>
+
+            <div>
+              <span class="eyebrow">Section C</span>
+              <h2 id="balance-heading">Study-Life Balance</h2>
+              <p class="section-lead" style="margin-bottom:1.25rem;">
+                Doing well at school lasts longer when the rest of your life stays nourished too.
+              </p>
+
+              <ul class="balance-list">
+                <li>
+                  <h3>Healthy study habits</h3>
+                  <p>
+                    Study in a comfortable, well-lit spot, stay hydrated, eat regular meals, and aim for consistent sleep instead of late-night marathons.
+                  </p>
+                </li>
+                <li>
+                  <h3>Taking regular breaks</h3>
+                  <p>
+                    Give yourself clear stopping points each evening so your mind can genuinely switch off, play, and recharge for tomorrow.
+                  </p>
+                </li>
+                <li>
+                  <h3>Maintaining hobbies</h3>
+                  <p>
+                    Keep making time for music, sports, drawing, reading for fun, gardening, or crafts — activities you enjoy simply for the joy of doing them.
+                  </p>
+                </li>
+                <li>
+                  <h3>Spending time with supportive people</h3>
+                  <p>
+                    Share laughs, stories, and honest check-ins with friends, siblings, and family. Good company lightens academic pressure more than almost anything else.
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. Positive Affirmations -->
+      <section id="affirmations" class="section hairline-top" aria-labelledby="affirmations-heading">
+        <div class="container">
+          <div class="section-head centered">
+            <span class="eyebrow">Section D</span>
+            <h2 id="affirmations-heading">Positive Affirmations</h2>
+            <p class="section-lead">
+              Encouraging reminders for the days when you feel hurried, doubtful, or tired.
+            </p>
+          </div>
+
+          <div class="affirmation-stage">
+            <span id="affirmation-counter" class="eyebrow" style="margin-bottom:0.25rem;">Affirmation 1 of 16</span>
+            <p id="affirmation-text" class="affirmation-text" aria-live="polite">
+              &ldquo;I am allowed to learn at my own pace.&rdquo;
+            </p>
+            <button type="button" id="new-affirmation-btn" class="btn btn-primary">
+              New Affirmation
+            </button>
+          </div>
+
+          <div class="affirmation-core-grid" aria-label="Core student affirmations">
+            <div class="affirmation-mini">&ldquo;I am allowed to learn at my own pace.&rdquo;</div>
+            <div class="affirmation-mini">&ldquo;One difficult day does not define me.&rdquo;</div>
+            <div class="affirmation-mini">&ldquo;Progress matters more than perfection.&rdquo;</div>
+            <div class="affirmation-mini">&ldquo;Asking for help is a strength.&rdquo;</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. Daily Mood Check-in -->
+      <section id="mood-checkin" class="section hairline-top" aria-labelledby="mood-heading">
+        <div class="container">
+          <div class="mood-card">
+            <div class="section-head" style="margin-bottom:1.25rem;">
+              <span class="eyebrow">Section E</span>
+              <h2 id="mood-heading">Daily Mood Check-in</h2>
+              <p class="section-lead">
+                How are you feeling right now? Select the option that feels closest to your moment to receive a supportive note.
+              </p>
+            </div>
+
+            <div class="mood-grid" role="group" aria-label="Select how you feel right now">
+              <button type="button" class="mood-btn" data-mood="calm" aria-pressed="false">
+                <span class="mood-emoji" aria-hidden="true">😌</span>
+                <span>Calm</span>
+              </button>
+              <button type="button" class="mood-btn" data-mood="hopeful" aria-pressed="false">
+                <span class="mood-emoji" aria-hidden="true">🙂</span>
+                <span>Hopeful</span>
+              </button>
+              <button type="button" class="mood-btn" data-mood="focused" aria-pressed="false">
+                <span class="mood-emoji" aria-hidden="true">🎯</span>
+                <span>Focused</span>
+              </button>
+              <button type="button" class="mood-btn" data-mood="grateful" aria-pressed="false">
+                <span class="mood-emoji" aria-hidden="true">🌿</span>
+                <span>Grateful</span>
+              </button>
+              <button type="button" class="mood-btn" data-mood="tired" aria-pressed="false">
+                <span class="mood-emoji" aria-hidden="true">😴</span>
+                <span>Tired</span>
+              </button>
+              <button type="button" class="mood-btn" data-mood="stressed" aria-pressed="false">
+                <span class="mood-emoji" aria-hidden="true">😣</span>
+                <span>Stressed</span>
+              </button>
+              <button type="button" class="mood-btn" data-mood="anxious" aria-pressed="false">
+                <span class="mood-emoji" aria-hidden="true">😟</span>
+                <span>Anxious</span>
+              </button>
+              <button type="button" class="mood-btn" data-mood="overwhelmed" aria-pressed="false">
+                <span class="mood-emoji" aria-hidden="true">😔</span>
+                <span>Overwhelmed</span>
+              </button>
+            </div>
+
+            <div id="mood-response" class="mood-response" aria-live="polite">
+              <h3>Choose a feeling above whenever you are ready</h3>
+              <p style="margin-bottom:0;">
+                There are no right or wrong feelings here. Every emotion simply gives a gentle clue about what might help you most today.
+              </p>
+            </div>
+
+            <p class="privacy-note">
+              Privacy promise: Your mood selection stays only in this moment on your screen. This website does not collect, transmit, or permanently store any personal mood information.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-brand-title">Student Mental Health &amp; Stress Relief Hub</div>
+            <p class="footer-message">
+              &ldquo;Taking care of your mind is just as important as taking care of your studies.&rdquo;
+            </p>
+          </div>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="breathe.html">Breathe</a>
+            <a href="toolkit.html">Toolkit</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-credits" aria-label="Project credits">
+          <div class="credit-item">CMR School, Kundapally</div>
+          <div class="credit-divider" aria-hidden="true"></div>
+          <div class="credit-item">Powered by Oroindia.com</div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

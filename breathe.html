@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guided Breathing &amp; Relaxation — Student Mental Health &amp; Stress Relief Hub</title>
+    <meta
+      name="description"
+      content="Practice calm, guided breathing with an animated breathing circle, gentle countdown timer, and flexible pacing to ease exam nerves and everyday student stress."
+    />
+    <meta property="og:title" content="Guided Breathing &amp; Relaxation — Student Mental Health &amp; Stress Relief Hub" />
+    <meta
+      property="og:description"
+      content="Practice calm, guided breathing with an animated breathing circle, gentle countdown timer, and flexible pacing to ease exam nerves and everyday student stress."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Shared Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-link">Student Wellness Hub</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="breathe.html" class="nav-link" aria-current="page">Breathe</a>
+          <a href="toolkit.html" class="nav-link">Toolkit</a>
+          <a href="about.html" class="nav-link">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="toolkit.html" class="btn btn-secondary btn-sm header-cta">Open Toolkit</a>
+          <button
+            type="button"
+            id="menu-toggle"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Open navigation menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="breathe.html" class="mobile-nav-link" aria-current="page">Breathe</a></li>
+          <li><a href="toolkit.html" class="mobile-nav-link">Toolkit</a></li>
+          <li><a href="about.html" class="mobile-nav-link">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="page-content">
+      <section class="page-hero" aria-labelledby="breathe-heading">
+        <div class="container page-hero-inner">
+          <span class="eyebrow">Guided Breathing &amp; Relaxation</span>
+          <h1 id="breathe-heading">Slow down for a few quiet breaths</h1>
+          <p>
+            Sit comfortably, let your shoulders relax, and follow the circle as it gently expands and softens. You are always free to pause, adjust the pace, or stop whenever you like.
+          </p>
+        </div>
+      </section>
+
+      <!-- Main Interactive Breathing Stage -->
+      <section class="section-tight" style="padding-top:0;" aria-label="Interactive breathing exercise">
+        <div class="container">
+          <div id="breathe-stage-wrap" class="breathe-stage-wrap ambient-on">
+            <!-- Optional calming background animation -->
+            <div class="ambient-layer" aria-hidden="true">
+              <span class="ambient-orb ambient-orb-1"></span>
+              <span class="ambient-orb ambient-orb-2"></span>
+              <span class="ambient-orb ambient-orb-3"></span>
+            </div>
+
+            <div class="breathe-stage-grid">
+              <!-- Animated Breathing Circle -->
+              <div class="breathe-visual-area">
+                <div
+                  id="breathing-shell"
+                  class="breathing-circle-shell"
+                  role="region"
+                  aria-label="Breathing pace guide"
+                >
+                  <div class="breath-ring breath-ring-outer" aria-hidden="true"></div>
+                  <div class="breath-ring breath-ring-mid" aria-hidden="true"></div>
+                  <div class="breath-core">
+                    <span id="breath-phase-label" class="breath-phase-label" aria-live="polite">Ready</span>
+                    <span id="breath-countdown" class="breath-countdown" aria-live="off">4</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Control Deck -->
+              <div class="breathe-deck">
+                <div>
+                  <span class="control-group-label" id="pattern-group-label">Choose a breathing rhythm</span>
+                  <div class="segmented-control" role="group" aria-labelledby="pattern-group-label">
+                    <button type="button" class="segment-btn" data-pattern="calm" aria-pressed="true">
+                      Classic 4–4–4
+                    </button>
+                    <button type="button" class="segment-btn" data-pattern="box" aria-pressed="false">
+                      Box 4–4–4–4
+                    </button>
+                    <button type="button" class="segment-btn" data-pattern="unwind" aria-pressed="false">
+                      Unwind 4–7–8
+                    </button>
+                  </div>
+                  <div id="phase-guide-row" class="phase-guide-row" aria-label="Breathing sequence"></div>
+                </div>
+
+                <p id="breathe-status-text" class="breathe-status-text" aria-live="polite">
+                  Choose a gentle rhythm and press Start when you are ready.
+                </p>
+
+                <div class="breathe-controls">
+                  <button type="button" id="breath-start-btn" class="btn btn-primary" aria-label="Start breathing exercise">
+                    Start
+                  </button>
+                  <button type="button" id="breath-pause-btn" class="btn btn-secondary" aria-label="Pause breathing exercise">
+                    Pause
+                  </button>
+                  <button type="button" id="breath-reset-btn" class="btn btn-ghost" aria-label="Reset breathing exercise">
+                    Reset
+                  </button>
+                </div>
+
+                <div class="ambient-toggle-row">
+                  <span id="ambient-label" class="ambient-toggle-label">Calming background animation</span>
+                  <button
+                    type="button"
+                    id="ambient-toggle-btn"
+                    class="switch-btn"
+                    role="switch"
+                    aria-checked="true"
+                    aria-labelledby="ambient-label"
+                  ></button>
+                </div>
+
+                <div class="session-stats tabular-nums">
+                  <span>Cycles completed: <strong id="breath-cycles">0</strong></span>
+                  <span aria-hidden="true">·</span>
+                  <span>Elapsed: <strong id="breath-elapsed">00:00</strong></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gentle-note">
+            <strong>Take it at your own pace:</strong> Breathing exercises should always feel gentle and comfortable. Never force a deep breath or hold longer than feels natural. If you feel lightheaded, return to your normal breathing and press Pause or Reset anytime.
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Slow Breathing Helps -->
+      <section class="section hairline-top" aria-labelledby="why-breathe-heading">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">How It Supports You</span>
+            <h2 id="why-breathe-heading">Why slow, comfortable breathing helps during stressful moments</h2>
+            <p class="section-lead">
+              When academic pressure builds up, breathing naturally becomes faster and shallower. Gently slowing your exhale sends a calm physical signal back to your body.
+            </p>
+          </div>
+
+          <div class="breath-benefits-grid">
+            <article class="card">
+              <div class="icon-mark" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"></path>
+                  <path d="M8 12s1.5 2 4 2 4-2 4-2"></path>
+                </svg>
+              </div>
+              <h3>Settles physical tension</h3>
+              <p>
+                A steady exhale relaxes tight shoulders, slows a racing heartbeat, and eases that uneasy feeling before tests or class presentations.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="icon-mark icon-mark--blue" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 12h4l3-7 4 14 3-7h4"></path>
+                </svg>
+              </div>
+              <h3>Clears mental clutter</h3>
+              <p>
+                Counting each calm inhale and exhale gives busy, looping thoughts a simple anchor — helping your mind return refreshed to what matters.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="icon-mark icon-mark--warm" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"></path>
+                </svg>
+              </div>
+              <h3>Supports restful transitions</h3>
+              <p>
+                Three or four quiet cycles after homework or right before sleep help signal to your body that it is safe to step out of study mode.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-brand-title">Student Mental Health &amp; Stress Relief Hub</div>
+            <p class="footer-message">
+              &ldquo;Taking care of your mind is just as important as taking care of your studies.&rdquo;
+            </p>
+          </div>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="breathe.html">Breathe</a>
+            <a href="toolkit.html">Toolkit</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+
+        <div class="footer-credits" aria-label="Project credits">
+          <div class="credit-item">CMR School, Kundapally</div>
+          <div class="credit-divider" aria-hidden="true"></div>
+          <div class="credit-item">Powered by Oroindia.com</div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
